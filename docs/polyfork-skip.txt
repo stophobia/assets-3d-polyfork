@@ -15,3 +15,4 @@ rapa-nui-carver-base list-filter
 cove-parrot-17850c glb-size-5333648
 sydney-tradie-in-hi-4bbf43 list-filter
 singapore-office-commuter-with-lanyard-base list-filter
+ghillie-suit-sniper-base list-filter
