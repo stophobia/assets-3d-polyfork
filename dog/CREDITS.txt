@@ -1,0 +1,5 @@
+Dog
+제작자: Polyfork
+출처: https://polyfork.dev/asset/dog-base
+라이선스: CC-BY 4.0
+표기: Dog by Polyfork (https://polyfork.dev/asset/dog-base), CC BY 4.0
