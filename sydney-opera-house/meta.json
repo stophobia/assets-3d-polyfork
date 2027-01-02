@@ -1,0 +1,15 @@
+{
+ "name": "Sydney Opera House",
+ "slug": "sydney-opera-house",
+ "zip": "sydney-opera-house.zip",
+ "file": "sydney-opera-house/sydney-opera-house.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/sydney-opera-house-06bb1e",
+ "license": "CC-BY 4.0",
+ "attr": "Sydney Opera House by Polyfork (https://polyfork.dev/asset/sydney-opera-house-06bb1e), CC BY 4.0",
+ "date": "2027-01-03",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
