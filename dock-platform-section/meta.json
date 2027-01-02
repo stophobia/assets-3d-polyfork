@@ -1,0 +1,15 @@
+{
+ "name": "Dock Platform Section",
+ "slug": "dock-platform-section",
+ "zip": "dock-platform-section.zip",
+ "file": "dock-platform-section/dock-platform-section.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/dock-platform-section-b36e7c",
+ "license": "CC-BY 4.0",
+ "attr": "Dock Platform Section by Polyfork (https://polyfork.dev/asset/dock-platform-section-b36e7c), CC BY 4.0",
+ "date": "2027-01-02",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
